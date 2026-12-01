@@ -13,6 +13,19 @@
 // Usa switch agrupando los casos que comparten la misma acción (sin repetir código).
 function tipoDeDia(dia) {
   // Tu código aquí
+  switch (dia) {
+    case "lunes":
+    case "martes":
+    case "miércoles":
+    case "jueves":
+    case "viernes":
+      return "día laboral";
+    case "sábado":
+    case "domingo":
+      return "fin de semana";
+    default:
+      return "día no válido";
+  }
 }
 
 // --- Reto 2: Mensaje según opción ---
@@ -22,6 +35,16 @@ function tipoDeDia(dia) {
 // Usa switch con break en cada case para que no se ejecute el siguiente.
 function mensajeOpcion(opcion) {
   // Tu código aquí
+  switch (opcion) {
+    case "a":
+      return "Opción A"
+    case "b":
+      return "Opción B"
+    case "c":
+      return "Opción C"
+    default: 
+      return "opción no válida"
+  }
 }
 
 // --- Reto 3: Categoría por código ---
@@ -32,6 +55,15 @@ function mensajeOpcion(opcion) {
 // Practica agrupar varios case que comparten la misma acción.
 function categoriaPorCodigo(codigo) {
   // Tu código aquí
+  switch (codigo) {
+    case "E1":
+    case "E2":
+      return "electrónica"
+    case "H1":
+      return "hogar"
+    default: 
+      return "desconocido"
+  }
 }
 
 // --- Reto 4: Días del mes ---
@@ -42,6 +74,25 @@ function categoriaPorCodigo(codigo) {
 // Usa switch agrupando los meses que tienen los mismos días.
 function diasDelMes(mes) {
   // Tu código aquí
+  switch (mes) {
+    case "ene":
+    case "mar":
+    case "may":
+    case "jul":
+    case "ago":
+    case "oct":
+    case "dic":
+      return 31
+    case "abr":
+    case "jun":
+    case "sep":
+    case "nov":
+      return 30
+    case "feb":
+      return 28
+    default: 
+      return 0
+  }
 }
 
 // --- Reto 5: Nivel de usuario ---
