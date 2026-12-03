@@ -75,20 +75,20 @@ function categoriaPorCodigo(codigo) {
 function diasDelMes(mes) {
   // Tu código aquí
   switch (mes) {
-    case "ene":
-    case "mar":
-    case "may":
-    case "jul":
-    case "ago":
-    case "oct":
-    case "dic":
+    case 1:
+    case 3:
+    case 5:
+    case 7:
+    case 8:
+    case 10:
+    case 12:
       return 31
-    case "abr":
-    case "jun":
-    case "sep":
-    case "nov":
+    case 4:
+    case 6:
+    case 9:
+    case 11:
       return 30
-    case "feb":
+    case 2:
       return 28
     default: 
       return 0
@@ -102,6 +102,16 @@ function diasDelMes(mes) {
 // Retorna "nivel no válido" para cualquier otro valor (default).
 function nivelDeUsuario(nivel) {
   // Tu código aquí
+  switch(nivel) {
+    case "principiante":
+      return "acceso básico"
+    case "intermedio":
+      return "acceso estándar"
+    case "avanzado":
+      return "acceso completo"
+    default:
+      return "nivel no válido"
+  }
 }
 
 module.exports = {
