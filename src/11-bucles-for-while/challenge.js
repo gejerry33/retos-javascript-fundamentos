@@ -11,6 +11,14 @@
 // Retorna un array con los números de 0 hasta n - 1 (ej: n = 5 → [0, 1, 2, 3, 4]).
 function numerosHastaN(n) {
   // Tu código aquí
+  const resultadoUno = []
+
+  for (let i = 0; i < n; i++) {
+    resultadoUno.push(i)
+  }
+
+  return resultadoUno
+
 }
 
 // --- Reto 2: while mientras se cumpla condición ---
@@ -18,6 +26,13 @@ function numerosHastaN(n) {
 // y se incrementa mientras sea menor que limite. Retorna el valor del contador al terminar.
 function contarConWhile(limite) {
   // Tu código aquí
+  let contador = 0
+
+  while (contador < limite) {
+    contador++
+  }
+
+  return contador
 }
 
 // --- Reto 3: do-while (al menos una ejecución) ---
@@ -26,6 +41,13 @@ function contarConWhile(limite) {
 // Así se ejecuta al menos una vez antes de validar. Retorna el contador al terminar.
 function contarConDoWhile(limite) {
   // Tu código aquí
+  let contadorDos = 0
+
+  do {
+    contadorDos++
+  } while (contadorDos < limite)
+
+  return contadorDos
 }
 
 // --- Reto 4: for con length e índice (array) ---
@@ -34,6 +56,13 @@ function contarConDoWhile(limite) {
 // Usa template literals y acceso por índice notas[i].
 function formatearNotasConFor(notas) {
   // Tu código aquí
+  const resultado = []
+
+  for (let i = 0; i < notas.length; i++) {
+    resultado.push(`Índice: ${i} -> Nota: ${notas[i]}`)
+  }
+
+  return resultado
 }
 
 // --- Reto 5: for...of y condición ---
@@ -42,6 +71,13 @@ function formatearNotasConFor(notas) {
 // Puedes usar if dentro del bucle para decidir.
 function tieneManzana(frutas) {
   // Tu código aquí
+  for (const fruta of frutas) {
+    if (fruta === "manzana") {
+      return true
+    }
+  }
+
+  return false
 }
 
 // --- Reto 6: for...in para objeto (clave-valor) ---
@@ -50,6 +86,13 @@ function tieneManzana(frutas) {
 // Accede al valor con notación de corchetes: objeto[clave]. Usa template literals.
 function clavesYValores(objeto) {
   // Tu código aquí
+  const resultadoDos = []
+
+  for (const clave in objeto) {
+    resultadoDos.push(`Clave: ${clave} -> Valor: ${objeto[clave]}`)
+  }
+
+  return resultadoDos
 }
 
 module.exports = {
